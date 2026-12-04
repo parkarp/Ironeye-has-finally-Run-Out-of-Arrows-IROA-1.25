@@ -1,0 +1,37 @@
+FACTORY HOOK READY result=00000000 buffers=0x0 format=0
+SWAPCHAIN WITH D3D12 QUEUE result=00000000 buffers=1920x1080 format=28
+PRESENT HOOK result=00000000 buffers=0x0 format=0
+GAME PRESENT result=00000000 buffers=1920x1080 format=28
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
+NATIVE HUD DRAW result=00000000 buffers=0x0 format=0
+NATIVE HUD RESIZE result=00000000 buffers=1920x1080 format=28
